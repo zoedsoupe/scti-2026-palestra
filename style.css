@@ -110,6 +110,12 @@ body,
   opacity: 0.6;
 }
 
+/* builtin `end` layout forces bg-black via scoped @apply; !important to beat it */
+.slidev-layout.end {
+  background-color: var(--nv-bg) !important;
+  color: var(--nv-fg) !important;
+}
+
 /* muted helper */
 .muted {
   color: var(--nv-muted);
